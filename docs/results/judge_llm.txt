@@ -1,0 +1,101 @@
+id m1 n1 r1 unsure1 m2 n2 r2 unsure2 better note
+1 2 2 2 0 2 2 0 0 1 Option 1 natural polite greeting
+2 1 2 0 0 2 2 2 0 2 Option 2 matches casual register
+3 2 2 2 0 2 2 1 0 1 Option 1 matches casual speech
+4 0 1 2 0 1 2 1 0 2 Option 2 partially conveys invitation
+5 2 2 2 0 1 2 1 0 1 Option 1 natural welcome
+6 0 2 0 0 0 1 2 0 tie Both fail to convey surname question
+7 1 1 2 0 1 1 1 0 1 Option 1 closer to intended introduction
+8 0 0 2 0 0 0 0 0 tie Both translations are unusable
+9 1 2 2 0 1 2 2 0 tie Both omit the late arrival nuance
+10 1 2 2 0 1 2 1 0 1 Option 1 preserves invitation better
+11 1 2 0 0 1 2 0 0 tie Both convey apology but misrepresent inconvenience
+12 0 0 1 0 0 0 1 0 tie Both translations are incomprehensible
+13 1 2 2 0 1 2 1 0 1 Option 1 conveys gratitude more explicitly
+14 1 2 2 0 2 2 2 0 2 Option 2 conveys both farewell and caution
+15 0 1 1 0 1 1 2 0 2 Option 2 partially conveys waiting
+16 2 2 2 0 2 2 2 0 tie Both are natural polite interruptions
+17 1 1 2 0 2 2 2 0 2 Option 2 naturally conveys reassurance
+18 1 1 2 0 1 1 2 0 tie Both fail to convey yielding the turn clearly
+19 1 2 2 0 1 1 0 0 1 Option 1 is a more appropriate apology
+20 1 2 2 0 2 2 2 0 2 Option 2 conveys happiness more accurately
+21 2 2 2 0 2 2 1 0 1 Option 1 naturally declines with a reason
+22 2 2 2 0 2 2 2 0 tie Both convey reconsideration naturally
+23 0 1 2 0 2 2 2 0 2 Option 2 correctly suggests postponing discussion
+24 1 2 2 0 1 2 1 0 1 Option 1 better conveys handling it independently
+25 1 1 2 0 2 2 2 0 2 Option 2 preserves the refusal and goodwill
+26 1 2 2 0 2 2 1 0 1 Option 1 is more appropriate polite refusal
+27 2 2 2 0 1 2 2 0 1 Option 1 better conveys temporary indisposition
+28 2 2 2 0 1 2 2 0 1 Option 1 preserves the suitability nuance
+29 1 1 2 0 1 1 1 0 1 Option 1 closer to acknowledging someone's kindness
+30 2 2 2 0 2 2 1 0 1 Option 1 sounds more natural in shopping
+31 2 2 0 0 2 2 2 0 2 Option 2 matches neutral politeness
+32 2 2 2 0 1 1 2 0 1 Option 1 correctly requests lowering volume
+33 0 0 1 0 2 2 2 0 2 Option 2 correctly requests closing the door
+34 2 2 0 0 2 2 2 0 2 Option 2 matches neutral polite register
+35 2 2 2 0 2 2 2 0 tie Both are natural requests for a photo
+36 2 2 2 0 2 2 2 0 tie Both correctly convey waiting five minutes
+37 2 2 1 0 1 1 2 0 1 Option 1 is more natural and accurate
+38 2 2 0 0 2 2 2 0 2 Option 2 matches casual register
+39 2 2 2 0 2 2 2 0 tie Both naturally request companionship
+40 2 2 0 0 2 2 2 0 2 Option 2 matches casual speech
+41 2 2 2 0 1 2 0 0 1 Option 1 includes the hot coffee specification
+42 1 2 2 0 2 2 2 0 2 Option 2 correctly asks about a larger size
+43 2 2 2 0 2 2 2 0 tie Both correctly ask about card payment
+44 2 2 2 0 2 2 2 0 2 Option 2 is more conversational and natural
+45 2 2 1 0 2 2 2 0 2 Option 2 matches neutral politeness
+46 0 1 2 0 0 1 2 0 tie Both fail to convey discount request
+47 1 1 2 0 1 1 0 0 1 Option 1 somewhat conveys delayed food
+48 0 1 2 0 0 1 2 0 tie Both fail to identify cilantro
+49 0 1 2 0 0 1 2 0 tie Both fail to convey takeaway request
+50 1 1 1 0 1 2 2 0 2 Option 2 is a natural casual command
+51 1 1 2 0 2 2 2 0 2 Option 2 naturally conveys missing luggage
+52 2 2 2 0 2 2 2 0 tie Both are appropriate parking questions
+53 1 2 2 0 1 2 2 0 tie Both omit the promise of improvement
+54 2 2 1 0 2 2 2 0 2 Option 2 matches neutral politeness
+55 2 2 0 0 2 2 2 0 2 Option 2 matches casual register
+56 2 2 2 0 2 2 2 0 tie Both naturally convey reassurance
+57 1 1 2 0 1 1 2 0 tie Both have incorrect Korean grammar
+58 1 1 2 0 0 0 2 0 1 Option 1 preserves the frightening nuance better
+59 2 2 2 0 2 2 0 0 1 Option 1 matches casual speech
+60 2 2 2 0 2 2 2 0 tie Both naturally express gratitude
+61 1 2 0 0 1 2 2 0 2 Option 2 matches casual register
+62 1 2 2 0 2 2 1 0 2 Option 2 more explicitly conveys pride
+63 1 2 2 0 1 2 0 0 1 Option 1 better captures concern about appearance
+64 1 1 2 0 1 1 2 0 tie Both fail to convey moving on
+65 0 0 2 0 0 0 2 0 tie Both fail to translate the idiom
+66 0 0 2 0 0 0 1 0 tie Both fail to convey agreement
+67 0 0 2 0 0 0 2 0 tie Both are meaningless transliterations
+68 2 2 2 0 1 1 1 0 1 Option 1 naturally conveys politeness
+69 0 0 2 0 0 0 2 0 tie Both fail to convey leaving things to fate
+70 1 1 0 0 1 2 2 0 2 Option 2 is more natural but incomplete
+71 0 1 2 0 0 1 2 0 tie Both fail to convey reciprocal sentiment
+72 0 0 2 0 0 0 1 0 tie Both translations are unusable
+73 0 1 2 0 0 1 2 0 tie Both fail to convey taking responsibility
+74 0 0 2 0 1 1 2 0 2 Option 2 partially conveys encouragement
+75 0 1 2 0 2 2 2 0 2 Option 2 captures the teasing meaning
+76 2 2 1 0 2 2 2 0 2 Option 2 matches casual register
+77 0 1 2 0 0 1 2 0 tie Both translate the idiom literally
+78 0 0 2 0 0 0 2 0 tie Both fail to capture the idiom
+79 0 1 2 0 0 1 2 0 tie Both fail to convey modest gift-giving
+80 0 0 2 0 0 0 1 0 tie Both fail to convey learning from mistakes
+81 2 2 2 0 2 2 0 0 1 Option 1 matches casual encouragement
+82 1 2 2 0 1 2 0 0 1 Option 1 matches casual register
+83 2 2 2 0 1 1 0 0 1 Option 1 conveys exaggeration naturally
+84 0 0 2 0 0 0 1 0 tie Both fail to convey owing a favor
+85 0 1 2 0 0 1 2 0 tie Both render the question unnaturally
+86 0 1 0 0 2 2 2 0 2 Option 2 correctly conveys dismissing an idea
+87 2 2 2 0 0 0 2 0 1 Option 1 correctly conveys telling someone to stop
+88 0 0 2 0 0 0 2 0 tie Both miss the irritated meaning
+89 1 2 1 0 2 2 2 0 2 Option 2 better conveys reassurance and ease
+90 2 2 2 0 2 2 2 0 tie Both convey forgetting naturally
+91 2 2 2 0 2 2 2 0 tie Both are identical and natural
+92 1 2 0 0 2 2 2 0 2 Option 2 matches casual disbelief
+93 0 1 2 0 1 2 2 0 2 Option 2 better conveys dismissive permission
+94 0 0 2 0 0 0 2 0 tie Both fail to convey indifference
+95 2 2 2 0 2 2 2 0 tie Both are appropriate formal responses
+96 2 2 2 0 1 2 2 0 1 Option 1 explicitly refers to attachment
+97 2 2 1 0 2 2 1 0 tie Both omit the request to take note
+98 2 2 2 0 2 2 1 0 1 Option 1 better preserves further discussion
+99 2 2 2 0 2 2 1 0 1 Option 1 is more appropriate formal gratitude
+100 2 2 2 0 1 2 0 0 1 Option 1 is more polite and appropriate

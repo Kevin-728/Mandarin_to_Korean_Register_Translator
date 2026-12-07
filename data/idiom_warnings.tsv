@@ -1,0 +1,67 @@
+pattern	reason	note
+辛苦了	failed_eval	translated wrongly in our evaluation (e.g. 路上辛苦了,快请坐。)
+不用客气	failed_eval	translated wrongly in our evaluation (e.g. 不用客气,应该的。)
+你太客气	rare	only 5 training examples
+劳驾	rare	only 18 training examples
+久仰	failed_eval	translated wrongly in our evaluation (e.g. 久仰大名。)
+请多关照	rare	only 7 training examples
+请多指教	rare	only 13 training examples
+彼此彼此	failed_eval	translated wrongly in our evaluation (e.g. 彼此彼此。)
+见笑	rare	only 5 training examples
+哪里哪里	rare	only 5 training examples
+您先请	rare	only 7 training examples
+小意思	rare	only 7 training examples
+不成敬意	failed_eval	translated wrongly in our evaluation (e.g. 一点小意思,不成敬意。)
+心领了	rare	only 16 training examples
+承蒙	rare	only 10 training examples
+再考虑考虑	rare	only 16 training examples
+改天再说	rare	only 5 training examples
+我再想想	rare	only 14 training examples
+想开点	rare	only 3 training examples
+别太勉强	rare	only 2 training examples
+少来	failed_eval	translated wrongly in our evaluation (e.g. 少来这一套。)
+吓死我了	failed_eval	translated wrongly in our evaluation (e.g. 你吓死我了!)
+笑死我了	rare	only 9 training examples
+真有你的	rare	only 16 training examples
+多保重	rare	only 7 training examples
+注意身体	rare	only 5 training examples
+真的假的	failed_eval	translated wrongly in our evaluation (e.g. 真的假的?)
+管他呢	failed_eval	translated wrongly in our evaluation (e.g. 管他呢。)
+烦不烦	failed_eval	translated wrongly in our evaluation (e.g. 你烦不烦啊?)
+我请客	failed_eval	translated wrongly in our evaluation (e.g. 我请客,别跟我抢。)
+包在我身上	failed_eval	translated wrongly in our evaluation (e.g. 这事儿包在我身上。)
+心里有数	failed_eval	translated wrongly in our evaluation (e.g. 我心里有数。)
+一言为定	failed_eval	translated wrongly in our evaluation (e.g. 一言为定!)
+说话算话	rare	only 7 training examples
+说曹操	failed_eval	translated wrongly in our evaluation (e.g. 说曹操,曹操就到。)
+马马虎虎	failed_eval	translated wrongly in our evaluation (e.g. 马马虎虎吧。)
+随缘	failed_eval	translated wrongly in our evaluation (e.g. 随缘吧。)
+这下麻烦了	rare	only 1 training examples
+一点小事	rare	only 10 training examples
+小菜一碟	rare	only 13 training examples
+半斤八两	rare	only 2 training examples
+吃一堑	failed_eval	translated wrongly in our evaluation (e.g. 吃一堑,长一智。)
+入乡随俗	rare	only 1 training examples
+一举两得	rare	only 3 training examples
+事半功倍	rare	only 3 training examples
+画蛇添足	rare	only 0 training examples
+对牛弹琴	rare	only 0 training examples
+马到成功	rare	only 3 training examples
+万事如意	rare	only 8 training examples
+心想事成	rare	only 5 training examples
+恭喜发财	rare	only 0 training examples
+一路平安	rare	only 16 training examples
+三思而后行	rare	only 3 training examples
+欲速则不达	rare	only 0 training examples
+塞翁失马	rare	only 0 training examples
+人山人海	rare	only 2 training examples
+熟能生巧	rare	only 3 training examples
+一目了然	rare	only 11 training examples
+拍马屁	rare	only 14 training examples
+开夜车	rare	only 4 training examples
+吃豆腐	rare	only 5 training examples
+碰壁	rare	only 5 training examples
+唱反调	rare	only 18 training examples
+钻牛角尖	rare	only 1 training examples
+马后炮	rare	only 2 training examples
+不靠谱	rare	only 18 training examples
