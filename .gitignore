@@ -9,9 +9,6 @@ data/raw/
 data/processed/scored.tsv
 data/processed/smoke*.tsv
 
-# videos
-videos/ 
-
 # training leftovers
 models/*/last/
 models/smoke/
